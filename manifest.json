@@ -76,8 +76,8 @@
       "brand": "HP",
       "arch": "x64",
       "match_keywords": ["HP ", "Hewlett-Packard", "LaserJet", "PageWide", "OfficeJet", "DeskJet"],
-      "driver_name": "HP Universal Printing PCL 6",
-      "inf_relative_path": "hpcu270u.inf",
+      "driver_name": "HP Universal Printing PCL 6 (v8.2.0)",
+      "inf_relative_path": "hpcu360u.inf",
       "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/hp_upd_pcl6_x64.zip",
       "sha256": ""
     },
