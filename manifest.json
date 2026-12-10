@@ -1,15 +1,104 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "drivers": [
     {
       "id": "ricoh_upd_pcl6_x64",
       "brand": "Ricoh",
       "arch": "x64",
-      "match_keywords": ["RICOH", "MP ", "IM ", "Aficio"],
-      "hardware_ids": ["USBPRINT\\RICOH*"],
+      "match_keywords": ["RICOH", "Aficio", "MP ", "IM ", "SP ", "Savins", "Lanier"],
       "driver_name": "RICOH PCL6 UniversalDriver V4.46",
       "inf_relative_path": "OEMSETUP.INF",
       "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/ricoh_upd_pcl6_x64.zip",
+      "sha256": ""
+    },
+    {
+      "id": "xerox_upd_pcl6_x64",
+      "brand": "Xerox / Fujifilm",
+      "arch": "x64",
+      "match_keywords": ["XEROX", "FUJI", "ApeosPort", "Apeos", "DocuCentre", "WorkCentre", "VersaLink", "AltaLink"],
+      "driver_name": "Xerox Global Print Driver PCL6",
+      "inf_relative_path": "x3UNIVX.inf",
+      "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/xerox_upd_pcl6_x64.zip",
+      "sha256": ""
+    },
+    {
+      "id": "konica_upd_pcl_x64",
+      "brand": "Konica Minolta",
+      "arch": "x64",
+      "match_keywords": ["KONICA", "MINOLTA", "bizhub"],
+      "driver_name": "KONICA MINOLTA Universal PCL",
+      "inf_relative_path": "KOBxxK__.inf",
+      "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/konica_upd_pcl_x64.zip",
+      "sha256": ""
+    },
+    {
+      "id": "toshiba_upd_x64",
+      "brand": "Toshiba",
+      "arch": "x64",
+      "match_keywords": ["TOSHIBA", "e-STUDIO"],
+      "driver_name": "TOSHIBA Universal Printer 2",
+      "inf_relative_path": "eSf6u.inf",
+      "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/toshiba_upd_x64.zip",
+      "sha256": ""
+    },
+    {
+      "id": "kyocera_upd_pcl6_x64",
+      "brand": "Kyocera",
+      "arch": "x64",
+      "match_keywords": ["KYOCERA", "TASKalfa", "ECOSYS", "FS-"],
+      "driver_name": "Kyocera Classic Universaldriver PCL6",
+      "inf_relative_path": "OEMSETUP.INF",
+      "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/kyocera_upd_pcl6_x64.zip",
+      "sha256": ""
+    },
+    {
+      "id": "sharp_ud3_pcl6_x64",
+      "brand": "Sharp",
+      "arch": "x64",
+      "match_keywords": ["SHARP", "MX-", "BP-", "AR-"],
+      "driver_name": "SHARP UD3 PCL6",
+      "inf_relative_path": "su0em.inf",
+      "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/sharp_ud3_pcl6_x64.zip",
+      "sha256": ""
+    },
+    {
+      "id": "canon_ufr2_x64",
+      "brand": "Canon",
+      "arch": "x64",
+      "match_keywords": ["CANON", "iR-ADV", "imageRUNNER", "iR ", "LBP", "MF"],
+      "driver_name": "Canon Generic Plus UFR II",
+      "inf_relative_path": "CNLB0MA64.INF",
+      "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/canon_ufr2_x64.zip",
+      "sha256": ""
+    },
+    {
+      "id": "hp_upd_pcl6_x64",
+      "brand": "HP",
+      "arch": "x64",
+      "match_keywords": ["HP ", "Hewlett-Packard", "LaserJet", "PageWide", "OfficeJet", "DeskJet"],
+      "driver_name": "HP Universal Printing PCL 6",
+      "inf_relative_path": "hpcu270u.inf",
+      "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/hp_upd_pcl6_x64.zip",
+      "sha256": ""
+    },
+    {
+      "id": "brother_upd_pcl_x64",
+      "brand": "Brother",
+      "arch": "x64",
+      "match_keywords": ["Brother", "HL-", "DCP-", "MFC-"],
+      "driver_name": "Brother Mono Universal Printer (PCL)",
+      "inf_relative_path": "brpum18a.inf",
+      "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/brother_upd_pcl_x64.zip",
+      "sha256": ""
+    },
+    {
+      "id": "epson_upd_x64",
+      "brand": "Epson",
+      "arch": "x64",
+      "match_keywords": ["EPSON", "WorkForce", "WF-", "AL-"],
+      "driver_name": "EPSON Universal Print Driver",
+      "inf_relative_path": "E_WF000E.INF",
+      "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/epson_upd_x64.zip",
       "sha256": ""
     }
   ]
