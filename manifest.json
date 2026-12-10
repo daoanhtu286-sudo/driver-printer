@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "drivers": [
+    {
+      "id": "ricoh_upd_pcl6_x64",
+      "brand": "Ricoh",
+      "arch": "x64",
+      "match_keywords": ["RICOH", "MP ", "IM ", "Aficio"],
+      "hardware_ids": ["USBPRINT\\RICOH*"],
+      "driver_name": "RICOH PCL6 UniversalDriver V4.46",
+      "inf_relative_path": "OEMSETUP.INF",
+      "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/ricoh_upd_pcl6_x64.zip",
+      "sha256": ""
+    }
+  ]
+}
