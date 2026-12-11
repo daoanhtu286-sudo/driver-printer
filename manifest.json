@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "drivers": [
     {
       "id": "ricoh_upd_pcl6_x64",
@@ -22,10 +22,77 @@
       "sha256": ""
     },
     {
-      "id": "konica_upd_pcl_x64",
-      "brand": "Konica Minolta",
+      "id": "konica_207i_gdi_x64",
+      "brand": "Konica Minolta GDI (207i/227i/247i)",
       "arch": "x64",
-      "match_keywords": ["KONICA", "MINOLTA", "bizhub"],
+      "match_keywords": ["207i", "227i", "247i"],
+      "driver_name": "KONICA MINOLTA 207i",
+      "inf_relative_path": "KOBxxK__.inf",
+      "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/konica_207i_gdi_x64.zip",
+      "sha256": ""
+    },
+    {
+      "id": "konica_225i_gdi_x64",
+      "brand": "Konica Minolta GDI (205i/225i)",
+      "arch": "x64",
+      "match_keywords": ["205i", "225i", "215i", "245i", "246i"],
+      "driver_name": "KONICA MINOLTA 225i",
+      "inf_relative_path": "KOBxxK__.inf",
+      "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/konica_225i_gdi_x64.zip",
+      "sha256": ""
+    },
+    {
+      "id": "konica_226_gdi_x64",
+      "brand": "Konica Minolta GDI (206/226/246)",
+      "arch": "x64",
+      "match_keywords": ["bizhub 206", "bizhub 226", "bizhub 246", "bizhub 216", "bizhub 236"],
+      "driver_name": "KONICA MINOLTA 226",
+      "inf_relative_path": "KOBxxK__.inf",
+      "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/konica_226_gdi_x64.zip",
+      "sha256": ""
+    },
+    {
+      "id": "konica_215_gdi_x64",
+      "brand": "Konica Minolta GDI (185/195/215/235)",
+      "arch": "x64",
+      "match_keywords": ["185e", "bizhub 185", "bizhub 195", "bizhub 215", "bizhub 235"],
+      "driver_name": "KONICA MINOLTA 215",
+      "inf_relative_path": "KOBxxK__.inf",
+      "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/konica_215_gdi_x64.zip",
+      "sha256": ""
+    },
+    {
+      "id": "konica_164_gdi_x64",
+      "brand": "Konica Minolta GDI (164/184/165)",
+      "arch": "x64",
+      "match_keywords": ["bizhub 164", "bizhub 184", "bizhub 165"],
+      "driver_name": "KONICA MINOLTA 164",
+      "inf_relative_path": "KOBxxK__.inf",
+      "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/konica_164_gdi_x64.zip",
+      "sha256": ""
+    },
+    {
+      "id": "konica_upd_pcl_x64",
+      "brand": "Konica Minolta Universal V3",
+      "arch": "x64",
+      "match_keywords": [
+        "300i", "360i", "450i", "550i", "650i", "750i", "850i", "950i",
+        "301i", "361i", "451i", "551i", "651i", "751i",
+        "308e", "368e", "458e", "558e", "658e",
+        "bizhub 308", "bizhub 368", "bizhub 458", "bizhub 558", "bizhub 658", "bizhub 758", "bizhub 808", "bizhub 958", "bizhub 759",
+        "bizhub 227", "bizhub 287", "bizhub 367",
+        "224e", "284e", "364e", "454e", "554e", "654e", "754e",
+        "bizhub 223", "bizhub 283", "bizhub 363", "bizhub 423", "bizhub 552", "bizhub 652",
+        "bizhub 200", "bizhub 250", "bizhub 350", "bizhub 211", "bizhub 222", "bizhub 282", "bizhub 362", "bizhub 421", "bizhub 501",
+        "C250i", "C300i", "C360i", "C450i", "C550i", "C650i", "C750i",
+        "C251i", "C301i", "C361i", "C451i", "C551i", "C651i", "C751i",
+        "C258", "C308", "C368", "C458", "C558", "C658",
+        "C224e", "C284e", "C364e", "C454e", "C554e", "C654e", "C754e",
+        "C220", "C280", "C360", "C452", "C552", "C652", "C203", "C253", "C353", "C451", "C550", "C650",
+        "3300i", "4000i", "4020i", "4700i", "4750i", "C3300i", "C3320i", "C3350i", "C4000i", "C4050i",
+        "bizhub 3320", "bizhub 4020", "bizhub 4050", "bizhub 4750", "C3350", "C3850",
+        "KONICA", "MINOLTA", "bizhub"
+      ],
       "driver_name": "KONICA MINOLTA Universal PCL",
       "inf_relative_path": "KOBxxK__.inf",
       "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/konica_upd_pcl_x64.zip",
@@ -77,8 +144,8 @@
       "arch": "x64",
       "match_keywords": ["HP ", "Hewlett-Packard", "LaserJet", "PageWide", "OfficeJet", "DeskJet"],
       "driver_name": "HP Universal Printing PCL 6",
-      "inf_relative_path": "hpcu360u.inf",
-      "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/upd-pcl6-win11-x64-8.2.0.26819.zip",
+      "inf_relative_path": "hpcu270u.inf",
+      "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/hp_upd_pcl6_x64.zip",
       "sha256": ""
     },
     {
