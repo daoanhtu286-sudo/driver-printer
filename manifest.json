@@ -21,13 +21,33 @@
       "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/xerox_upd_pcl6_x64.zip",
       "sha256": ""
     },
-    {
+  {
       "id": "konica_207i_gdi_x64",
-      "brand": "Konica Minolta GDI (207i/227i/247i)",
+      "brand": "Konica Minolta GDI (207i)",
       "arch": "x64",
-      "match_keywords": ["207i", "227i", "247i"],
+      "match_keywords": ["207i"],
       "driver_name": "KONICA MINOLTA 207i",
-      "inf_relative_path": "KOBxxK__.inf",
+      "inf_relative_path": "ARRwG.inf",
+      "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/konica_207i_gdi_x64.zip",
+      "sha256": ""
+    },
+    {
+      "id": "konica_227i_gdi_x64",
+      "brand": "Konica Minolta GDI (227i)",
+      "arch": "x64",
+      "match_keywords": ["227i"],
+      "driver_name": "KONICA MINOLTA 227i",
+      "inf_relative_path": "ARRwG.inf",
+      "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/konica_207i_gdi_x64.zip",
+      "sha256": ""
+    },
+    {
+      "id": "konica_247i_gdi_x64",
+      "brand": "Konica Minolta GDI (247i)",
+      "arch": "x64",
+      "match_keywords": ["247i"],
+      "driver_name": "KONICA MINOLTA 247i",
+      "inf_relative_path": "ARRwG.inf",
       "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/konica_207i_gdi_x64.zip",
       "sha256": ""
     },
@@ -94,7 +114,7 @@
         "KONICA", "MINOLTA", "bizhub"
       ],
       "driver_name": "KONICA MINOLTA Universal PCL",
-      "inf_relative_path": "KOBxxK__.inf",
+      "inf_relative_path": "KOAWOJ__.inf",
       "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/konica_upd_pcl_x64.zip",
       "sha256": ""
     },
