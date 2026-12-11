@@ -52,12 +52,32 @@
       "sha256": ""
     },
     {
-      "id": "konica_225i_gdi_x64",
-      "brand": "Konica Minolta GDI (205i/225i)",
+      "id": "konica_205i_gdi_x64",
+      "brand": "Konica Minolta GDI (205i)",
       "arch": "x64",
-      "match_keywords": ["205i", "225i", "215i", "245i", "246i"],
+      "match_keywords": ["205i"],
+      "driver_name": "KONICA MINOLTA 205i",
+      "inf_relative_path": "ARRG.inf",
+      "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/konica_225i_gdi_x64.zip",
+      "sha256": ""
+    },
+    {
+      "id": "konica_225i_gdi_x64",
+      "brand": "Konica Minolta GDI (225i)",
+      "arch": "x64",
+      "match_keywords": ["225i"],
       "driver_name": "KONICA MINOLTA 225i",
-      "inf_relative_path": "KOBxxK__.inf",
+      "inf_relative_path": "ARRG.inf",
+      "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/konica_225i_gdi_x64.zip",
+      "sha256": ""
+    },
+    {
+      "id": "konica_245i_gdi_x64",
+      "brand": "Konica Minolta GDI (245i)",
+      "arch": "x64",
+      "match_keywords": ["245i"],
+      "driver_name": "KONICA MINOLTA 245i",
+      "inf_relative_path": "ARRG.inf",
       "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/konica_225i_gdi_x64.zip",
       "sha256": ""
     },
