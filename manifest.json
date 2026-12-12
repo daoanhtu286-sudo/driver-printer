@@ -82,12 +82,32 @@
       "sha256": ""
     },
     {
-      "id": "konica_226_gdi_x64",
-      "brand": "Konica Minolta GDI (206/226/246)",
+      "id": "konica_206_gdi_x64",
+      "brand": "Konica Minolta GDI (206)",
       "arch": "x64",
-      "match_keywords": ["bizhub 206", "bizhub 226", "bizhub 246", "bizhub 216", "bizhub 236"],
+      "match_keywords": ["bizhub 206", "MINOLTA 206", "MINOLTA206"],
+      "driver_name": "KONICA MINOLTA 206",
+      "inf_relative_path": "ARG.inf",
+      "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/konica_226_gdi_x64.zip",
+      "sha256": ""
+    },
+    {
+      "id": "konica_226_gdi_x64",
+      "brand": "Konica Minolta GDI (226)",
+      "arch": "x64",
+      "match_keywords": ["bizhub 226", "MINOLTA 226", "MINOLTA226"],
       "driver_name": "KONICA MINOLTA 226",
-      "inf_relative_path": "KOBxxK__.inf",
+      "inf_relative_path": "ARG.inf",
+      "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/konica_226_gdi_x64.zip",
+      "sha256": ""
+    },
+    {
+      "id": "konica_246_gdi_x64",
+      "brand": "Konica Minolta GDI (246)",
+      "arch": "x64",
+      "match_keywords": ["bizhub 246", "MINOLTA 246", "MINOLTA246"],
+      "driver_name": "KONICA MINOLTA 246",
+      "inf_relative_path": "ARG.inf",
       "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/konica_226_gdi_x64.zip",
       "sha256": ""
     },
