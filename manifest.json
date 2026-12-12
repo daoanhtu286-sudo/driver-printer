@@ -112,26 +112,6 @@
       "sha256": ""
     },
     {
-      "id": "konica_215_gdi_x64",
-      "brand": "Konica Minolta GDI (185/195/215/235)",
-      "arch": "x64",
-      "match_keywords": ["185e", "bizhub 185", "bizhub 195", "bizhub 215", "bizhub 235"],
-      "driver_name": "KONICA MINOLTA 215",
-      "inf_relative_path": "KOBxxK__.inf",
-      "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/konica_215_gdi_x64.zip",
-      "sha256": ""
-    },
-    {
-      "id": "konica_164_gdi_x64",
-      "brand": "Konica Minolta GDI (164/184/165)",
-      "arch": "x64",
-      "match_keywords": ["bizhub 164", "bizhub 184", "bizhub 165"],
-      "driver_name": "KONICA MINOLTA 164",
-      "inf_relative_path": "KOBxxK__.inf",
-      "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/konica_164_gdi_x64.zip",
-      "sha256": ""
-    },
-    {
       "id": "konica_upd_pcl_x64",
       "brand": "Konica Minolta Universal V3",
       "arch": "x64",
