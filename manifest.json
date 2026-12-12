@@ -169,6 +169,16 @@
       "sha256": ""
     },
     {
+      "id": "canon_lbp2900_x64",
+      "brand": "Canon LBP2900",
+      "arch": "x64",
+      "match_keywords": ["LBP2900", "LBP 2900"],
+      "driver_name": "Canon LBP2900",
+      "inf_relative_path": "CNAB4STD.INF",
+      "download_url": "https://github.com/daoanhtu286-sudo/driver-printer/releases/download/v1.0/canon_lbp2900_x64.zip",
+      "sha256": ""
+    },
+    {
       "id": "canon_ufr2_x64",
       "brand": "Canon",
       "arch": "x64",
